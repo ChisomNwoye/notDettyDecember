@@ -10,7 +10,6 @@ public class ConvertToUpperCase{
         letter = (char)(letter - 32);
       }
       toUpperCaseWord = toUpperCaseWord + letter;
-      //return toUpperCaseWord;
     }
     return toUpperCaseWord;
   }
